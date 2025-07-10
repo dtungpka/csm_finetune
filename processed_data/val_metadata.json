@@ -1,0 +1,1852 @@
+[
+  {
+    "text": "CẦU MONG CHO DUYÊN LÀNH",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK02/VIVOSSPK02_R193.wav",
+    "speaker": 2
+  },
+  {
+    "text": "NÊN CÁC TRƯỜNG CHỈ NHẮM VÀO SỐ LƯỢNG LÀ CHÍNH",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK04/VIVOSSPK04_R045.wav",
+    "speaker": 4
+  },
+  {
+    "text": "CHÀNH BÀNH CHẰNG CHỊT CHỖ NÀO CŨNG CÓ",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK11/VIVOSSPK11_R113.wav",
+    "speaker": 11
+  },
+  {
+    "text": "MỘT KẾ HOẠCH KHÔNG PHẢI LÀ MỘT GIẤC MƠ",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK11/VIVOSSPK11_R097.wav",
+    "speaker": 11
+  },
+  {
+    "text": "TỐI CỨ NGỦ LƠ MƠ VÌ LO LÀM KHÔNG CÓ CÁ",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK10/VIVOSSPK10_R104.wav",
+    "speaker": 10
+  },
+  {
+    "text": "ĐƯỢC TÌM THẤY",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK01/VIVOSSPK01_R199.wav",
+    "speaker": 1
+  },
+  {
+    "text": "LIỀN CHẠY THEO NẮM LẤY CỬA SAU XE BUÝT",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK12/VIVOSSPK12_R081.wav",
+    "speaker": 12
+  },
+  {
+    "text": "DỰ LUẬT HIỆN VẪN ĐANG ĐƯỢC TRANH CÃI Ở THƯỢNG VIỆN",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK12/VIVOSSPK12_R103.wav",
+    "speaker": 12
+  },
+  {
+    "text": "MANG DÁNG VẺ CỦA MỘT NGƯỜI PHỤ NỮ",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK05/VIVOSSPK05_R060.wav",
+    "speaker": 5
+  },
+  {
+    "text": "TỪ THẮT LƯNG CHẠY THEO CỘT SỐNG",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK03/VIVOSSPK03_R069.wav",
+    "speaker": 3
+  },
+  {
+    "text": "KÉO LÊ MÃ TẤU TRÊN MẶT ĐƯỜNG",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK03/VIVOSSPK03_R064.wav",
+    "speaker": 3
+  },
+  {
+    "text": "VÀ SẮP XẾP THEO ĐÚNG BỐI CẢNH PHIM",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK01/VIVOSSPK01_R135.wav",
+    "speaker": 1
+  },
+  {
+    "text": "MÀ CHẲNG CÓ LẤY MỘT NGUYÊN NHÂN NÀO CẢ",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK02/VIVOSSPK02_R074.wav",
+    "speaker": 2
+  },
+  {
+    "text": "NGƯỜI ĐÀN ÔNG NÀY CÓ LẼ LÀ MỘT NÔNG DÂN",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK03/VIVOSSPK03_R096.wav",
+    "speaker": 3
+  },
+  {
+    "text": "GÂY RA NHIỀU PHIỀN TOÁI CHO CHỊ EM",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK09/VIVOSSPK09_R156.wav",
+    "speaker": 9
+  },
+  {
+    "text": "TỪ CỬA BIỂN LẠCH QUÈN THUỘC XÃ SƠN HẢI HUYỆN QUỲNH LƯU",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK03/VIVOSSPK03_R053.wav",
+    "speaker": 3
+  },
+  {
+    "text": "NHƯNG BẠN PHẢI NGON NGỌT VỚI HỌ TRONG SUỐT THỜI GIAN LÀM VIỆC",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK08/VIVOSSPK08_R113.wav",
+    "speaker": 8
+  },
+  {
+    "text": "TỪ RẠN SAN HÔ MÀ CHÚNG CƯ TRÚ",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK12/VIVOSSPK12_R095.wav",
+    "speaker": 12
+  },
+  {
+    "text": "HÃY HỎI BẢN THÂN BẠN MỘT CÁCH KIÊN QUYẾT VÀ NGHIÊM KHẮC",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK07/VIVOSSPK07_R178.wav",
+    "speaker": 7
+  },
+  {
+    "text": "ĐÃ ĐƯỢC HUẤN LUYỆN TẠI CÁC TRẠI ĐÀO TẠO",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK10/VIVOSSPK10_R150.wav",
+    "speaker": 10
+  },
+  {
+    "text": "THẾ ĐÃ CÒNG CHƯA ĐÒM CHƯA",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK03/VIVOSSPK03_R172.wav",
+    "speaker": 3
+  },
+  {
+    "text": "CÁC BẠN TRƯỜNG CHUYÊN BẠCH LIÊU GỌI HƯNG LÀ CON RÁI CÁ HỒ HÓC LỞ",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK02/VIVOSSPK02_R171.wav",
+    "speaker": 2
+  },
+  {
+    "text": "NĂM NAY LÀ BƯỚC NGOẶC TRONG CUỘC ĐỜI CỦA CON",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK09/VIVOSSPK09_R151.wav",
+    "speaker": 9
+  },
+  {
+    "text": "THÀNH PHỐ LUÔN LẨN QUẤT MÙI HỔ",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK05/VIVOSSPK05_R116.wav",
+    "speaker": 5
+  },
+  {
+    "text": "BỊ HÔN MÊ",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK08/VIVOSSPK08_R125.wav",
+    "speaker": 8
+  },
+  {
+    "text": "NHẬN THI CÔNG CÔNG TRÌNH VỀ MỘC",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK12/VIVOSSPK12_R039.wav",
+    "speaker": 12
+  },
+  {
+    "text": "CHO PHÉP CON GẤU PHẢN ỨNG LẠI NHỮNG CÚ THỌC LÉC",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK02/VIVOSSPK02_R058.wav",
+    "speaker": 2
+  },
+  {
+    "text": "NGÀY THƯỜNG CHÙ Ụ THÌ ĐƯỢC",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK07/VIVOSSPK07_R132.wav",
+    "speaker": 7
+  },
+  {
+    "text": "CÓ MỘT BÀ GIÀ MỚI NGHỈ VIỆC",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK05/VIVOSSPK05_R174.wav",
+    "speaker": 5
+  },
+  {
+    "text": "HÀNG VẠN LÍNH VỚI NHIỀU KHÍ CỤ VÀ CÁC PHƯƠNG TIỆN CHIẾN ĐẤU HẠNG NẶNG",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK09/VIVOSSPK09_R152.wav",
+    "speaker": 9
+  },
+  {
+    "text": "NÉT SON ẤY ĐƯỢC KHƠI MÀO VẼ NÊN BẰNG SỰ CHUNG TAY CỦA ĐÔI UYÊN ƯƠNG",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK12/VIVOSSPK12_R114.wav",
+    "speaker": 12
+  },
+  {
+    "text": "KHÔNG PHẢI LÀ NGUYÊN NHÂN GÂY CHỨNG VIÊM KHỚP GỐI",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK07/VIVOSSPK07_R017.wav",
+    "speaker": 7
+  },
+  {
+    "text": "MUỐN SÀNH ĐIỆU NGUYÊN CON",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK01/VIVOSSPK01_R049.wav",
+    "speaker": 1
+  },
+  {
+    "text": "VÀO GÓC PHẢI TRỐNG RỖNG",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK03/VIVOSSPK03_R052.wav",
+    "speaker": 3
+  },
+  {
+    "text": "TÁP CẢ VÀO CÁI CHẠN BẾP",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK03/VIVOSSPK03_R130.wav",
+    "speaker": 3
+  },
+  {
+    "text": "LÚC CUA TRỞ MÀU ĐỎ AU THÌ ĐEM NẤU NƯỚC MẮM",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK04/VIVOSSPK04_R112.wav",
+    "speaker": 4
+  },
+  {
+    "text": "VÀ CÁI ĐÒN GÁNH XUỐNG LAU CHÙI RẤT KĨ LƯỠNG",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK02/VIVOSSPK02_R015.wav",
+    "speaker": 2
+  },
+  {
+    "text": "VẪN MẮC NỢ CHÍNH MÌNH",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK03/VIVOSSPK03_R136.wav",
+    "speaker": 3
+  },
+  {
+    "text": "BỞI ĐÓ LÀ MỘT TRONG NHỮNG ĐIỀU RĂN CHUNG",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK01/VIVOSSPK01_R160.wav",
+    "speaker": 1
+  },
+  {
+    "text": "CÂY HOA NHÀI VÀ DƯƠNG XỈ TẠO VẺ SƯƠNG GIÁ",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK10/VIVOSSPK10_R186.wav",
+    "speaker": 10
+  },
+  {
+    "text": "CÓ TRỌNG LƯỢNG NHẸ NHƯ GỖ VÀ CỨNG NHƯ THÉP",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK05/VIVOSSPK05_R023.wav",
+    "speaker": 5
+  },
+  {
+    "text": "NHIỀU NGÔI NHÀ",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK12/VIVOSSPK12_R175.wav",
+    "speaker": 12
+  },
+  {
+    "text": "NHƯ TÌNH TRẠNG LỆCH TRỤC",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK03/VIVOSSPK03_R024.wav",
+    "speaker": 3
+  },
+  {
+    "text": "ĐÓ LÀ CÂU CHUYỆN CẢM ĐỘNG TRÊN NHỮNG ĐỈNH NÚI CAO NGẤT",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK05/VIVOSSPK05_R013.wav",
+    "speaker": 5
+  },
+  {
+    "text": "PHẦN NÀO MANG TÍNH ĐIỀU HÒA THỊ TRƯỜNG",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK01/VIVOSSPK01_R122.wav",
+    "speaker": 1
+  },
+  {
+    "text": "ĐỨA BÉ BÒ LỔM NGỔM RA TRÔNG MƯA",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK10/VIVOSSPK10_R130.wav",
+    "speaker": 10
+  },
+  {
+    "text": "CÓ THỂ KÍCH THÍCH SỰ PHÁT TRIỂN CỦA CÁC TẾ BÀO NÃO",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK01/VIVOSSPK01_R162.wav",
+    "speaker": 1
+  },
+  {
+    "text": "Ở MỘT VÙNG CAO",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK10/VIVOSSPK10_R082.wav",
+    "speaker": 10
+  },
+  {
+    "text": "HOẶC NƯỚC MÍA ĐỂ CHẾ CÁC LOẠI NƯỚC GIẢI KHÁT THANH NHIỆT TRONG MÙA HÈ",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK08/VIVOSSPK08_R197.wav",
+    "speaker": 8
+  },
+  {
+    "text": "CHẢY NHÃO DƯỚI NẮNG",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK01/VIVOSSPK01_R057.wav",
+    "speaker": 1
+  },
+  {
+    "text": "NÊN MẸ ĐÃ ĐI ĐẾN QUYẾT ĐỊNH LÀ KHÔNG SINH TÔI RA",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK04/VIVOSSPK04_R097.wav",
+    "speaker": 4
+  },
+  {
+    "text": "CÁI NỒI NƯỚC ĐỔ NGHIÊNG",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK08/VIVOSSPK08_R035.wav",
+    "speaker": 8
+  },
+  {
+    "text": "MỘT VÀI NGƯỜI BẮT ĐẦU SÔI BỤNG ẬM ẠCH",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK09/VIVOSSPK09_R078.wav",
+    "speaker": 9
+  },
+  {
+    "text": "THƠ ĐANG THỜI HẨM HIU",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK05/VIVOSSPK05_R075.wav",
+    "speaker": 5
+  },
+  {
+    "text": "BỨC TRANH MÀU NƯỚC TUYỆT VỜI CỦA QUÁCH PHONG",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK02/VIVOSSPK02_R073.wav",
+    "speaker": 2
+  },
+  {
+    "text": "NHỮNG TRƯỜNG HỢP MẮC BỆNH ĐƯỢC PHÁT HIỆN ĐẦU TIÊN",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK04/VIVOSSPK04_R091.wav",
+    "speaker": 4
+  },
+  {
+    "text": "ĐỂ TẠO CẢM GIÁC MẮT TO TRÒN HƠN",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK06/VIVOSSPK06_R092.wav",
+    "speaker": 6
+  },
+  {
+    "text": "RỆ NGÃ XUỐNG RỆ ĐƯỜNG",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK12/VIVOSSPK12_R079.wav",
+    "speaker": 12
+  },
+  {
+    "text": "NHỮNG NGƯỜI BẢO VỆ MÔI TRƯỜNG THIÊN NHIÊN",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK10/VIVOSSPK10_R136.wav",
+    "speaker": 10
+  },
+  {
+    "text": "CHUNG QUANH NHÀ LÀ NHỮNG GIAN GỖ CƠI NỚI THÊM",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK08/VIVOSSPK08_R025.wav",
+    "speaker": 8
+  },
+  {
+    "text": "ÁO XỐNG ƯỚT NHẸP NHƯNG VẪN LÀM TRÒ",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK02/VIVOSSPK02_R174.wav",
+    "speaker": 2
+  },
+  {
+    "text": "VÀ CẶP ĐÙI NÚNG NÍNH NHỮNG TÚI MỠ DỄ GHÉT",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK12/VIVOSSPK12_R148.wav",
+    "speaker": 12
+  },
+  {
+    "text": "ỊCH GÃ TO BÉO ỤC ỊCH",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK06/VIVOSSPK06_R067.wav",
+    "speaker": 6
+  },
+  {
+    "text": "NHỮNG CUỘC THĂM DÒ THỈNH THOẢNG CHO THẤY NGƯỜI NHẬT LO LẮNG",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK04/VIVOSSPK04_R138.wav",
+    "speaker": 4
+  },
+  {
+    "text": "VẪN CHƯA THỂ GIẢI THÍCH VIỆC NÀY",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK05/VIVOSSPK05_R100.wav",
+    "speaker": 5
+  },
+  {
+    "text": "ĐẢM BẢO",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK10/VIVOSSPK10_R013.wav",
+    "speaker": 10
+  },
+  {
+    "text": "GIỜ CỨ NHẤP NHA NHẤP NHỔM",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK09/VIVOSSPK09_R176.wav",
+    "speaker": 9
+  },
+  {
+    "text": "CHUYỆN TÌNH CỦA THANH THẾ TỔ VÀ ĐỔNG TIỂU UYỂN",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK09/VIVOSSPK09_R075.wav",
+    "speaker": 9
+  },
+  {
+    "text": "ĐƯỢC CHA ÔNG TƯ XEM TỈ MỈ TỪNG CHIẾC VẢY CHÂN",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK06/VIVOSSPK06_R026.wav",
+    "speaker": 6
+  },
+  {
+    "text": "ĐÁ CÁ LIA THIA DƯỚI BÓNG CÂY ĐẦU XÓM",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK07/VIVOSSPK07_R172.wav",
+    "speaker": 7
+  },
+  {
+    "text": "NÌNH CHẮC NÌNH NỊCH",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK10/VIVOSSPK10_R079.wav",
+    "speaker": 10
+  },
+  {
+    "text": "DẪN KHÁCH ĐẾN MUA SẮM",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK05/VIVOSSPK05_R139.wav",
+    "speaker": 5
+  },
+  {
+    "text": "TẤT CẢ NHỮNG ĐIỀU QUÝ GIÁ NÀY",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK04/VIVOSSPK04_R198.wav",
+    "speaker": 4
+  },
+  {
+    "text": "LÒNG TÔI LẠI DÂNG LÊN NỖI NIỀM NHỚ THƯƠNG DA DIẾT",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK12/VIVOSSPK12_R163.wav",
+    "speaker": 12
+  },
+  {
+    "text": "MONG MUỐN ĐƯỢC TRẢ ĐŨA",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK02/VIVOSSPK02_R023.wav",
+    "speaker": 2
+  },
+  {
+    "text": "CHÍNH LÀ MỘT TRONG NHỮNG NGUYÊN NHÂN",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK04/VIVOSSPK04_R191.wav",
+    "speaker": 4
+  },
+  {
+    "text": "ĐỂ PHÁT HIỆN ĐƯỢC DẤU CHÂN NGƯỜI ĐẾN GẦN",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK10/VIVOSSPK10_R047.wav",
+    "speaker": 10
+  },
+  {
+    "text": "NÊN NHIỆM VỤ CỦA MỘT SỐ NGƯỜI TẠM THỜI THAY ĐỔI",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK05/VIVOSSPK05_R039.wav",
+    "speaker": 5
+  },
+  {
+    "text": "NÊN ÔNG TÌNH NGUYỆN VÀO LÀM CHO MỘT BỆNH VIỆN TRẺ EM",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK11/VIVOSSPK11_R190.wav",
+    "speaker": 11
+  },
+  {
+    "text": "HIẾM KHI LẶP LẠI NHỮNG CÂU ĐÃ NÓI",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK01/VIVOSSPK01_R110.wav",
+    "speaker": 1
+  },
+  {
+    "text": "NẬM NHÙ",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK04/VIVOSSPK04_R176.wav",
+    "speaker": 4
+  },
+  {
+    "text": "TUẦN RỒI",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK01/VIVOSSPK01_R101.wav",
+    "speaker": 1
+  },
+  {
+    "text": "VẪN LÀ TRẬN CHIẾN SONG MÃ",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK09/VIVOSSPK09_R142.wav",
+    "speaker": 9
+  },
+  {
+    "text": "BỞI VÌ VẤN ĐỀ TRẬT TỰ AN TOÀN GIAO THÔNG",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK10/VIVOSSPK10_R068.wav",
+    "speaker": 10
+  },
+  {
+    "text": "TRONG THẾ CHIẾN THỨ HAI",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK10/VIVOSSPK10_R009.wav",
+    "speaker": 10
+  },
+  {
+    "text": "MỘT CON NGƯỜI SÍNH THÀNH TÍCH",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK11/VIVOSSPK11_R119.wav",
+    "speaker": 11
+  },
+  {
+    "text": "NÊN TẤT CẢ ĐỀU CHUẨN BỊ",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK04/VIVOSSPK04_R047.wav",
+    "speaker": 4
+  },
+  {
+    "text": "LIỆU NÓ CÓ CỞI ĐƯỢC NHỮNG MẮC MÍU HIỆN NAY",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK11/VIVOSSPK11_R073.wav",
+    "speaker": 11
+  },
+  {
+    "text": "KHÔNG ÍT HỌC SINH CÓ BỐ BỊ NGHIỆN",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK05/VIVOSSPK05_R184.wav",
+    "speaker": 5
+  },
+  {
+    "text": "NẾU BẠN CHẤP NHẬN",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK11/VIVOSSPK11_R085.wav",
+    "speaker": 11
+  },
+  {
+    "text": "ĐẾN MÙA TỰU TRƯỜNG",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK11/VIVOSSPK11_R146.wav",
+    "speaker": 11
+  },
+  {
+    "text": "CÓ THÂM Ý NHƠN SINH ĐỘC CHIÊU",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK10/VIVOSSPK10_R195.wav",
+    "speaker": 10
+  },
+  {
+    "text": "VỚI VIỆC HẤP THU NGUỒN VỐN BÊN NGOÀI ĐỔ VÀO",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK07/VIVOSSPK07_R112.wav",
+    "speaker": 7
+  },
+  {
+    "text": "THÌ NHỮNG KHÓ KHĂN ĐÓ CÀNG LÀM HỌ KHỐN ĐỐN HƠN",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK10/VIVOSSPK10_R188.wav",
+    "speaker": 10
+  },
+  {
+    "text": "VÌ CHẤT BÉO KHÔNG LÀM CHO TRẺ ẤM LÊN",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK11/VIVOSSPK11_R057.wav",
+    "speaker": 11
+  },
+  {
+    "text": "VÀ CUỐI CÙNG NÓ SẼ BỊ CHÌM TRONG QUÊN LÃNG",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK07/VIVOSSPK07_R095.wav",
+    "speaker": 7
+  },
+  {
+    "text": "SÁI NGÃ SÁI TAY",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK04/VIVOSSPK04_R175.wav",
+    "speaker": 4
+  },
+  {
+    "text": "TÔI VỪA ĐÁNH MẤT HOÀN TOÀN",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK04/VIVOSSPK04_R072.wav",
+    "speaker": 4
+  },
+  {
+    "text": "PHÍCH NƯỚC ĐỰNG NƯỚC SÔI ĐỂ PHA TRÀ",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK10/VIVOSSPK10_R011.wav",
+    "speaker": 10
+  },
+  {
+    "text": "NHÓM THANH LONG TRẺ DIỄN TIỂU PHẨM HÀI HẮC BẠCH TRANH HÙNG",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK05/VIVOSSPK05_R176.wav",
+    "speaker": 5
+  },
+  {
+    "text": "CÔNG VIỆC Ở ĐÂY KHÔNG CHỈ LÀ CHUYỆN VIẾT LÁCH VÀ GÕ BÀN PHÍM",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK07/VIVOSSPK07_R073.wav",
+    "speaker": 7
+  },
+  {
+    "text": "NGƯ DÂN NGUYỄN VĂN MÙI",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK08/VIVOSSPK08_R045.wav",
+    "speaker": 8
+  },
+  {
+    "text": "CHO GIỚI NGHỆ SĨ TRONG NGOÀI NƯỚC",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK12/VIVOSSPK12_R083.wav",
+    "speaker": 12
+  },
+  {
+    "text": "DO ĐÓ CẦN XÂY DỰNG MỘT NHÂN VẬT QUỀNH MỚI",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK05/VIVOSSPK05_R022.wav",
+    "speaker": 5
+  },
+  {
+    "text": "XẮN QUẦN VƯỢT QUA LÀ BƯỚC VÀO THẾ GIỚI",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK12/VIVOSSPK12_R031.wav",
+    "speaker": 12
+  },
+  {
+    "text": "LÀ NHỮNG HÀNH ĐỘNG CHÍNH THỨC ĐỂ LÀM QUEN",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK09/VIVOSSPK09_R132.wav",
+    "speaker": 9
+  },
+  {
+    "text": "NHỮNG TRÀNG VỖ TAY VANG DỘI NHƯ THỜI HÁT NHÓM",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK01/VIVOSSPK01_R125.wav",
+    "speaker": 1
+  },
+  {
+    "text": "CŨNG CÓ THỂ LÀ MỘT CÔNG VIỆC",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK05/VIVOSSPK05_R151.wav",
+    "speaker": 5
+  },
+  {
+    "text": "CHO PHÉP HAI NGƯỜI CÙNG THAM GIA",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK07/VIVOSSPK07_R193.wav",
+    "speaker": 7
+  },
+  {
+    "text": "EM HỒ VĂN THƯƠNG BỊ DỊ TẬT TỪ KHI MỚI SINH",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK07/VIVOSSPK07_R122.wav",
+    "speaker": 7
+  },
+  {
+    "text": "LÀ IM LẶNG LẮNG NGHE SỰ KHÔN NGOAN BÊN TRONG MÌNH MÁCH BẢO",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK07/VIVOSSPK07_R067.wav",
+    "speaker": 7
+  },
+  {
+    "text": "CỌNG RƠM VỤ MÙA ĐỐT CHÁY HỒNG VỤ CHIÊM",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK10/VIVOSSPK10_R098.wav",
+    "speaker": 10
+  },
+  {
+    "text": "THÌ CÓ THỂ NÓI",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK09/VIVOSSPK09_R197.wav",
+    "speaker": 9
+  },
+  {
+    "text": "HOẶC DÀNH CHO NHỮNG CHUYỆN VỤN VẶT KHIẾN HẮN MẤT THỜI GIAN",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK11/VIVOSSPK11_R021.wav",
+    "speaker": 11
+  },
+  {
+    "text": "NÀY HƠN NGƯỜI TA CHỚ",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK11/VIVOSSPK11_R008.wav",
+    "speaker": 11
+  },
+  {
+    "text": "VÌ NGHĨ PHẬN LÀM VỢ PHẢI NHƯỜNG NHỊN",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK08/VIVOSSPK08_R131.wav",
+    "speaker": 8
+  },
+  {
+    "text": "CHO ĐẾN TRIẾT HỌC MÁC LÊ NIN BẰNG TIẾNG PHÁP",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK11/VIVOSSPK11_R064.wav",
+    "speaker": 11
+  },
+  {
+    "text": "GIÓ MANG HƠI ẤM PHA CHÚT LÀNH LẠNH CỦA TIẾT XUÂN",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK09/VIVOSSPK09_R155.wav",
+    "speaker": 9
+  },
+  {
+    "text": "THÌ TÔI CŨNG CHƯA BIẾT CHÉO CHẸO CHÈO CHEO LÀ THẾ NÀO",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK11/VIVOSSPK11_R030.wav",
+    "speaker": 11
+  },
+  {
+    "text": "NGHE TÔI NÓI KHÔNG CÓ TẤM HÌNH NÀO",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK08/VIVOSSPK08_R095.wav",
+    "speaker": 8
+  },
+  {
+    "text": "BẢO DƯỠNG CÔNG NGHIỆP",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK10/VIVOSSPK10_R055.wav",
+    "speaker": 10
+  },
+  {
+    "text": "GIỮA HIỆN TƯỢNG TOÀN CẦU ẤM LÊN VÀ MỐI ĐE DỌA ĐẾN CÁC LOÀI",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK10/VIVOSSPK10_R118.wav",
+    "speaker": 10
+  },
+  {
+    "text": "CÓ NHIỀU CHUỒNG NGỰA NÀY",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK04/VIVOSSPK04_R182.wav",
+    "speaker": 4
+  },
+  {
+    "text": "KHI BẠN VỪA MẤT ĐI MỘT NGƯỜI MÀ BẠN YÊU QUÝ",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK12/VIVOSSPK12_R155.wav",
+    "speaker": 12
+  },
+  {
+    "text": "GẦY TỌP",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK06/VIVOSSPK06_R014.wav",
+    "speaker": 6
+  },
+  {
+    "text": "NHƯ THANH LƯƠNG SƠN TÁN PHẬT THI CỦA NGÔ MAI THÔN",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK04/VIVOSSPK04_R068.wav",
+    "speaker": 4
+  },
+  {
+    "text": "CUỘC LY HÔN CHÍNH THỨC ĐƯỢC CÔNG NHẬN VỀ MẶT PHÁP LÝ",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK06/VIVOSSPK06_R040.wav",
+    "speaker": 6
+  },
+  {
+    "text": "HAI THIẾU NIÊN THỪA LỆNH CHỦ QUÁN BƯỚC TỚI LỒNG SẮT",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK10/VIVOSSPK10_R028.wav",
+    "speaker": 10
+  },
+  {
+    "text": "HAI MƯƠI CON GÁI CON TRAI",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK05/VIVOSSPK05_R073.wav",
+    "speaker": 5
+  },
+  {
+    "text": "TRONG KHI VẪN CÒN RẤT NHIỀU NGƯỜI TRÔI GIẠT TRÊN CÁC THUYỀN CỨU SINH",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK12/VIVOSSPK12_R097.wav",
+    "speaker": 12
+  },
+  {
+    "text": "ỐM MỘT TRẬN MÀ NGƯỜI RỐC ĐI",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK10/VIVOSSPK10_R027.wav",
+    "speaker": 10
+  },
+  {
+    "text": "VÀ THƯỜNG LÀ CÁC TỆP TIN QUAN TRỌNG BIẾN MẤT",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK12/VIVOSSPK12_R105.wav",
+    "speaker": 12
+  },
+  {
+    "text": "TRÒN TRÕN CÓ MỘT ĐĨA XÔI",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK10/VIVOSSPK10_R146.wav",
+    "speaker": 10
+  },
+  {
+    "text": "MỘT CHÂN KHÔNG CÓ CÒN CHÂN KIA BỊ VẸO LỆCH KHÔNG THỂ ĐỨNG ĐƯỢC",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK08/VIVOSSPK08_R129.wav",
+    "speaker": 8
+  },
+  {
+    "text": "CŨNG LÀ LÚC CÁI ĐẦU LÂU TRẮNG BỆCH NHE RĂNG PHÓNG RA",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK05/VIVOSSPK05_R109.wav",
+    "speaker": 5
+  },
+  {
+    "text": "MÀ LÒNG CỨ PHÂN VÂN VỀ LẼ ĐIÊN TỈNH Ở ĐỜI",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK01/VIVOSSPK01_R157.wav",
+    "speaker": 1
+  },
+  {
+    "text": "DO ĐÓ NẾU ĐƯỢC BẠN HỮU QUẢNG NINH MỜI CHÉN",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK12/VIVOSSPK12_R142.wav",
+    "speaker": 12
+  },
+  {
+    "text": "THƯỜNG XUYÊN XẢY RA HIỆN TƯỢNG ĐẠO VĂN QUỴT NHUẬN BÚT",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK03/VIVOSSPK03_R079.wav",
+    "speaker": 3
+  },
+  {
+    "text": "CỘI NGUỒN CỦA TÌNH TRẠNG ĐÓ",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK12/VIVOSSPK12_R174.wav",
+    "speaker": 12
+  },
+  {
+    "text": "KẼ HỞ TRONG CÔNG TÁC ĐẢM BẢO TÍNH AN TOÀN",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK08/VIVOSSPK08_R016.wav",
+    "speaker": 8
+  },
+  {
+    "text": "SỬ DỤNG KỸ THUẬT",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK06/VIVOSSPK06_R047.wav",
+    "speaker": 6
+  },
+  {
+    "text": "TÌM CÁCH LẬT MẶT KẺ CẬY QUYỀN GIỮA CHỐN CÔNG ĐƯỜNG",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK01/VIVOSSPK01_R077.wav",
+    "speaker": 1
+  },
+  {
+    "text": "HÃY NGHE CHONG CHÓNG GIÓ ĐỂ THẤY NHỮNG ƯỚC MƠ NGÀY BÉ THƠ",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK02/VIVOSSPK02_R172.wav",
+    "speaker": 2
+  },
+  {
+    "text": "CÓ THÊM TIẾNG TÍ TÁCH CỦI LỬA NẤU NỒI BÁNH CHƯNG",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK11/VIVOSSPK11_R034.wav",
+    "speaker": 11
+  },
+  {
+    "text": "BONG BÓNG CÓ LẼ ĐÃ HÌNH THÀNH DO CÁ VOI ĐANG LẶN SÂU",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK04/VIVOSSPK04_R039.wav",
+    "speaker": 4
+  },
+  {
+    "text": "TẦM NHÌN BAO QUÁT CẢ MỘT VÙNG",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK05/VIVOSSPK05_R198.wav",
+    "speaker": 5
+  },
+  {
+    "text": "BẠN SẼ THẤY KHOAN KHOÁI VÀ DỄ CHỊU",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK06/VIVOSSPK06_R130.wav",
+    "speaker": 6
+  },
+  {
+    "text": "KHÍ HẬU BIẾN ĐỔI ĐÃ LÀM NẢY SINH MỘT LOẠI HÌNH DU LỊCH MỚI",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK08/VIVOSSPK08_R062.wav",
+    "speaker": 8
+  },
+  {
+    "text": "VÀ MÔI TRƯỜNG ĐƯỢC CHÚ TRỌNG PHÁT HUY",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK11/VIVOSSPK11_R009.wav",
+    "speaker": 11
+  },
+  {
+    "text": "LÚC MỚI LÀM",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK05/VIVOSSPK05_R179.wav",
+    "speaker": 5
+  },
+  {
+    "text": "THẾ GIỚI ĐÃ QUÁ CHẬM TRỄ TRONG VIỆC ĐƯA THUỐC ĐẾN CHO NGƯỜI BỆNH",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK09/VIVOSSPK09_R074.wav",
+    "speaker": 9
+  },
+  {
+    "text": "THƯỜNG XẢY RA KHI GẬP CỔ HAY XOAY ĐẦU",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK09/VIVOSSPK09_R173.wav",
+    "speaker": 9
+  },
+  {
+    "text": "TỪ VỆT BỒ HÓNG NÂU TRẦM",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK06/VIVOSSPK06_R160.wav",
+    "speaker": 6
+  },
+  {
+    "text": "NẾU GÂY RA HẬU QUẢ CŨNG PHẢI BỒI THƯỜNG CHO DÂN",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK02/VIVOSSPK02_R097.wav",
+    "speaker": 2
+  },
+  {
+    "text": "BỖNG MỘT NGÀY KIA",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK06/VIVOSSPK06_R110.wav",
+    "speaker": 6
+  },
+  {
+    "text": "ĐỂ NHÌN THẤY SỰ KHÔI HÀI",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK02/VIVOSSPK02_R033.wav",
+    "speaker": 2
+  },
+  {
+    "text": "LÀ NHỮNG DẤU HIỆU ĐÁNG CHÚ Ý NHẤT",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK08/VIVOSSPK08_R073.wav",
+    "speaker": 8
+  },
+  {
+    "text": "HƠN THẾ NỮA BẠN CÓ THỂ LÀM ĐIỀU ĐÓ MỘT CÁCH RẤT NHẸ NHÀNG",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK10/VIVOSSPK10_R180.wav",
+    "speaker": 10
+  },
+  {
+    "text": "CHỈ CÓ NGƯỜI TRỰC TIẾP SẢN XUẤT NÔNG NGHIỆP",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK05/VIVOSSPK05_R004.wav",
+    "speaker": 5
+  },
+  {
+    "text": "THÌ BỖNG NHIÊN NGƯNG NGANG VÌ NHỮNG TRỤC TRẶC VỀ BẢN QUYỀN",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK08/VIVOSSPK08_R084.wav",
+    "speaker": 8
+  },
+  {
+    "text": "CHỨ KHÔNG PHẢI LÀ TỪ CÁC YÊU CẦU RIÊNG LẺ",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK01/VIVOSSPK01_R117.wav",
+    "speaker": 1
+  },
+  {
+    "text": "CÒN HỒ TRÔNG RẤT CỨNG",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK05/VIVOSSPK05_R059.wav",
+    "speaker": 5
+  },
+  {
+    "text": "ĐÙA GIỠN NGẢ NGỚN",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK08/VIVOSSPK08_R032.wav",
+    "speaker": 8
+  },
+  {
+    "text": "ANH BẮT ĐẦU CHỜ Ở KÍ TÚC XÁ ĐỂ ĐƯA EM ĐẾN TRƯỜNG",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK05/VIVOSSPK05_R008.wav",
+    "speaker": 5
+  },
+  {
+    "text": "NHƯNG KHÔNG THÀNH",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK05/VIVOSSPK05_R193.wav",
+    "speaker": 5
+  },
+  {
+    "text": "NÓI CÂU GÌ CŨNG PHẢI CÓ ĐẦU CÓ ĐUÔI",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK01/VIVOSSPK01_R088.wav",
+    "speaker": 1
+  },
+  {
+    "text": "BUỘC THÁO DỠ PHẦN VI PHẠM NGAY NHƯ QUẬN BÌNH THẠNH",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK12/VIVOSSPK12_R013.wav",
+    "speaker": 12
+  },
+  {
+    "text": "ĐANG NHANH TAY BẸO BUỘC HÀNG CẢI BẮP",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK03/VIVOSSPK03_R001.wav",
+    "speaker": 3
+  },
+  {
+    "text": "CỦA NGHIÊN CỨU KHOA HỌC TRONG CÁC TRƯỜNG ĐẠI HỌC Ở MỸ",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK04/VIVOSSPK04_R020.wav",
+    "speaker": 4
+  },
+  {
+    "text": "NAY MỚI ĐƯỢC DỌN DẸP ĐỂ NUÔI HEO",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK08/VIVOSSPK08_R050.wav",
+    "speaker": 8
+  },
+  {
+    "text": "LÀ KINH DOANH THEO KIỂU NHÚNG MŨI VÀO MỌI LĨNH VỰC",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK11/VIVOSSPK11_R112.wav",
+    "speaker": 11
+  },
+  {
+    "text": "KIỂU DÁNG THÌ CŨNG VÔ CÙNG PHONG PHÚ",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK05/VIVOSSPK05_R026.wav",
+    "speaker": 5
+  },
+  {
+    "text": "CHÂN MÀY CÓ GÓC CẠNH VỚI ĐỈNH CAO HƠN ĐƯỜNG CHÂN MÀY",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK09/VIVOSSPK09_R053.wav",
+    "speaker": 9
+  },
+  {
+    "text": "HAI LƯ HƯƠNG CỔ BẰNG ĐỒNG MUN",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK02/VIVOSSPK02_R195.wav",
+    "speaker": 2
+  },
+  {
+    "text": "ĂN UỐNG XONG XUÔI",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK07/VIVOSSPK07_R187.wav",
+    "speaker": 7
+  },
+  {
+    "text": "MIỆNG THÌ LẢM NHẢM KHÔNG BIẾT NĂM NAY CÓ VỀ QUÊ ĐƯỢC KHÔNG",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK06/VIVOSSPK06_R006.wav",
+    "speaker": 6
+  },
+  {
+    "text": "TÁC ĐỘNG VÀO CÂY NHÃN GIÚP NÓ PHÁT TRIỂN TỐT",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK06/VIVOSSPK06_R080.wav",
+    "speaker": 6
+  },
+  {
+    "text": "NÊN CÁC KHU VỰC BỊ ẢNH HƯỞNG TRONG THỜI GIAN VỪA QUA",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK05/VIVOSSPK05_R016.wav",
+    "speaker": 5
+  },
+  {
+    "text": "VẪN LÀ ĐI GIÀY CAO GÓT",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK04/VIVOSSPK04_R067.wav",
+    "speaker": 4
+  },
+  {
+    "text": "TÔI KHÔNG BIẾT ANH THẤY NHỮNG GÌ",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK09/VIVOSSPK09_R089.wav",
+    "speaker": 9
+  },
+  {
+    "text": "MỘT SỐ NGƯỜI KHÁC LẠI ĐI THEO HƯỚNG NGƯỢC LẠI",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK05/VIVOSSPK05_R112.wav",
+    "speaker": 5
+  },
+  {
+    "text": "MÀ CÂY VẪN KHÔNG CÓ TRÁI HOẶC CÓ THÌ RẤT ÈO UỘT",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK09/VIVOSSPK09_R038.wav",
+    "speaker": 9
+  },
+  {
+    "text": "CÓ MỘT CON CHÓ XỤC LAI ĐANG NGỒI Ở PHÍA SAU CÁI CHUỒNG",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK07/VIVOSSPK07_R080.wav",
+    "speaker": 7
+  },
+  {
+    "text": "VẢI LỤA",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK11/VIVOSSPK11_R138.wav",
+    "speaker": 11
+  },
+  {
+    "text": "CẢ BỐN NGƯỜI CÙNG LÚC DÙNG ĐÁ NÉM VÀO ĐẦU",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK09/VIVOSSPK09_R114.wav",
+    "speaker": 9
+  },
+  {
+    "text": "CÁC ĐƯỜNG NÉT CỦA CƠ THỂ HÌNH DẠNG NÀY",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK06/VIVOSSPK06_R032.wav",
+    "speaker": 6
+  },
+  {
+    "text": "AN NGỒI TRÊN MÕM ĐÁ TRÒN",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK10/VIVOSSPK10_R048.wav",
+    "speaker": 10
+  },
+  {
+    "text": "CẢM GIÁC MỐC THẾCH DO ẨM ƯỚT",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK03/VIVOSSPK03_R127.wav",
+    "speaker": 3
+  },
+  {
+    "text": "CÁC TÊN TỘI PHẠM NÀY ĐÃ ĐỘT KÍCH",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK08/VIVOSSPK08_R087.wav",
+    "speaker": 8
+  },
+  {
+    "text": "VÌ NẾU GIẬT MÌNH",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK10/VIVOSSPK10_R168.wav",
+    "speaker": 10
+  },
+  {
+    "text": "ĐỂ TỰ MÌNH TÌM RA CÁC CHÂN LÝ CỦA ĐẠO PHẬT",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK05/VIVOSSPK05_R001.wav",
+    "speaker": 5
+  },
+  {
+    "text": "NHƯNG VẪN CỐ THU XẾP CÓ ĐƯỢC MỘT NỤ CƯỜI",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK08/VIVOSSPK08_R044.wav",
+    "speaker": 8
+  },
+  {
+    "text": "ĐÓ LÀ HAI VỊ THẦN CỦA MÙA MÀNG VÀ SỰ SỐNG",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK09/VIVOSSPK09_R073.wav",
+    "speaker": 9
+  },
+  {
+    "text": "TỪ NGÔI NHÀ VĂNG VẲNG NHỮNG TIẾNG HÚ NHƯ TRONG PHIM KINH DỊ",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK09/VIVOSSPK09_R044.wav",
+    "speaker": 9
+  },
+  {
+    "text": "ĐỒNG NGHĨA VỚI VIỆC KHÔNG AI CÓ THỂ LÀM CHO BẠN SỢ HÃI NỮA",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK06/VIVOSSPK06_R048.wav",
+    "speaker": 6
+  },
+  {
+    "text": "ĐỂ ĐẸP HƠN VÀ AN TOÀN HƠN",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK07/VIVOSSPK07_R190.wav",
+    "speaker": 7
+  },
+  {
+    "text": "VÀ HUYỀN BÍ",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK03/VIVOSSPK03_R120.wav",
+    "speaker": 3
+  },
+  {
+    "text": "VÌ MÓN TẢ PÍ LÙ ẤY",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK07/VIVOSSPK07_R115.wav",
+    "speaker": 7
+  },
+  {
+    "text": "VÀO NHỮNG CHUYỆN BUỒN KHỔ HAY TIẾC NUỐI",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK10/VIVOSSPK10_R116.wav",
+    "speaker": 10
+  },
+  {
+    "text": "THẬM CHÍ ĐÔI KHI NỔI GIẬN CŨNG HOÀN TOÀN THÍCH HỢP",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK05/VIVOSSPK05_R103.wav",
+    "speaker": 5
+  },
+  {
+    "text": "THỤC QUYÊN ĐÃ NỘP GIẤY TRẮNG",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK05/VIVOSSPK05_R015.wav",
+    "speaker": 5
+  },
+  {
+    "text": "TÀI NĂNG CŨNG CHỈ CẦN ĐỦ TẾU TÁO VỚI VÀI BA CHÙM HÀI KỊCH",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK11/VIVOSSPK11_R099.wav",
+    "speaker": 11
+  },
+  {
+    "text": "HÌNH NHƯ BÀ MỆT MỎI LẮM RỒI",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK07/VIVOSSPK07_R009.wav",
+    "speaker": 7
+  },
+  {
+    "text": "RA TRƯỚC CỬA CỨ DỘI NƯỚC ÀO ÀO",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK08/VIVOSSPK08_R071.wav",
+    "speaker": 8
+  },
+  {
+    "text": "BÊN TRÊN LÀ BỨC HOÀNH PHI CÓ NĂM ĐẠI TỰ THẾP VÀNG",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK05/VIVOSSPK05_R175.wav",
+    "speaker": 5
+  },
+  {
+    "text": "LÀ MỘT Ý TƯỞNG KHÁ LẠ",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK02/VIVOSSPK02_R123.wav",
+    "speaker": 2
+  },
+  {
+    "text": "CẢM GIÁC GƯỜNG GƯỢNG",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK12/VIVOSSPK12_R117.wav",
+    "speaker": 12
+  },
+  {
+    "text": "NHƯNG ĐẾN NAY VẪN CHƯA ĐẾN LƯỢT NHẬN TIỀN",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK07/VIVOSSPK07_R107.wav",
+    "speaker": 7
+  },
+  {
+    "text": "MÀ NHỮNG MÁI HIÊN NÀY CÒN CÓ ĐƯỢC SỰ RIÊNG TƯ CẦN THIẾT",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK01/VIVOSSPK01_R113.wav",
+    "speaker": 1
+  },
+  {
+    "text": "NÊN CÓ CHẾ ĐỘ KHUYẾN CÁO TRỪNG PHẠT NGHIÊM MINH",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK09/VIVOSSPK09_R106.wav",
+    "speaker": 9
+  },
+  {
+    "text": "TIẾP TỤC SỐNG TRONG CÁC Ổ CHUỘT NHỚP NHÚA",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK03/VIVOSSPK03_R005.wav",
+    "speaker": 3
+  },
+  {
+    "text": "HAI VỢ CHỒNG THỊ TỚN VÀ VĂN ĐỤC",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK04/VIVOSSPK04_R158.wav",
+    "speaker": 4
+  },
+  {
+    "text": "NHƯNG PHẢI NHÌN NHẬN NHỮNG CÔ GÁI ĐỨC XỨNG ĐÁNG CHIẾN THẮNG",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK03/VIVOSSPK03_R133.wav",
+    "speaker": 3
+  },
+  {
+    "text": "ĐỂ ĐÁNH GIÁ CHẤT LƯỢNG",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK03/VIVOSSPK03_R135.wav",
+    "speaker": 3
+  },
+  {
+    "text": "CỦA CẦU THỦ GAO LIN TRUNG QUỐC",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK07/VIVOSSPK07_R192.wav",
+    "speaker": 7
+  },
+  {
+    "text": "VÂNG CÓ LẼ CHỈ CÓ NHỮNG CÂY CỌ VÀ CHÈ MỚI SỐNG NỔI",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK05/VIVOSSPK05_R140.wav",
+    "speaker": 5
+  },
+  {
+    "text": "TÌNH YÊU VÀ LỜI ĐÁP",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK10/VIVOSSPK10_R163.wav",
+    "speaker": 10
+  },
+  {
+    "text": "KHÔNG PHẢI VÌ TÔI KHÔNG COI TRỌNG CHẤT LƯỢNG",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK05/VIVOSSPK05_R157.wav",
+    "speaker": 5
+  },
+  {
+    "text": "MỖI TUẦN TÔI LẠI CÓ MỘT CHUYẾN RỜ TUA TRÀ VINH SÀI GÒN",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK01/VIVOSSPK01_R137.wav",
+    "speaker": 1
+  },
+  {
+    "text": "MỘT XE ĐẦU KÉO HÚC",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK04/VIVOSSPK04_R131.wav",
+    "speaker": 4
+  },
+  {
+    "text": "VÀ NHƯ THẾ NHỮNG ĐIỀU TỐT ĐẸP",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK12/VIVOSSPK12_R009.wav",
+    "speaker": 12
+  },
+  {
+    "text": "RẰNG THÌ LÀ HÃY TỎ VẺ NGÁN NGẨM CÁI TRÒ CON NÍT ĐÓ",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK03/VIVOSSPK03_R197.wav",
+    "speaker": 3
+  },
+  {
+    "text": "NỬA ĐÊM CON YÊU QUÁI XUẤT HIỆN",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK12/VIVOSSPK12_R118.wav",
+    "speaker": 12
+  },
+  {
+    "text": "CON MÌNH LÚC CHƠI VỚI BẠN THÌ NÓI LÍU LO",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK06/VIVOSSPK06_R118.wav",
+    "speaker": 6
+  },
+  {
+    "text": "THUYỀN TRƯỞNG VỘI VÀNG LÊN BUỒNG LÁI",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK12/VIVOSSPK12_R004.wav",
+    "speaker": 12
+  },
+  {
+    "text": "CÓ NHIỀU NGƯỜI TÔI CÒN NHỚ ĐƯỢC CẢ TÊN",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK11/VIVOSSPK11_R018.wav",
+    "speaker": 11
+  },
+  {
+    "text": "ĐÂY LÀ MỘT NỖ LỰC MỚI CỦA CHÍNH QUYỀN NHẰM MỞ RỘNG MẢNG XANH",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK10/VIVOSSPK10_R060.wav",
+    "speaker": 10
+  },
+  {
+    "text": "VÀ TẠM THỜI HAI MẮT KHÔNG NHÌN THẤY GÌ",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK11/VIVOSSPK11_R096.wav",
+    "speaker": 11
+  },
+  {
+    "text": "NẰM TRONG TUYẾN THAM QUAN DU LỊCH MIỀN NÚI CỦA QUẢNG NAM",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK04/VIVOSSPK04_R173.wav",
+    "speaker": 4
+  },
+  {
+    "text": "ĐANG XEM XÉT CÓ ĐƯA RA CÁO BUỘC NÀO HAY KHÔNG",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK12/VIVOSSPK12_R109.wav",
+    "speaker": 12
+  },
+  {
+    "text": "CHIẾC CÙ NÈO VÀNG GIỐNG NHAU ẤY",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK10/VIVOSSPK10_R078.wav",
+    "speaker": 10
+  },
+  {
+    "text": "DÀNH TẤT CẢ THỜI GIAN CỦA BẠN",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK06/VIVOSSPK06_R053.wav",
+    "speaker": 6
+  },
+  {
+    "text": "VÀ NHỮNG PHIM NÀY ĐÃ TRỞ NÊN BẤT HỦ",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK03/VIVOSSPK03_R200.wav",
+    "speaker": 3
+  },
+  {
+    "text": "ĐÃ VƯỢT QUÁ CON SỐ MỘT VẠN MÀ BAN TỔ CHỨC ƯỚC LƯỢNG",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK09/VIVOSSPK09_R160.wav",
+    "speaker": 9
+  },
+  {
+    "text": "MỘT ĐẢNG MÀ GIẤU GIẾM KHUYẾT ĐIỂM CỦA MÌNH LÀ MỘT ĐẢNG HỎNG",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK11/VIVOSSPK11_R156.wav",
+    "speaker": 11
+  },
+  {
+    "text": "QUỜN TUI LÂN LA TỚI MỘT SẠP CHỊ BÁN HÀNG",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK11/VIVOSSPK11_R080.wav",
+    "speaker": 11
+  },
+  {
+    "text": "CŨNG VÌ VẬY",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK09/VIVOSSPK09_R006.wav",
+    "speaker": 9
+  },
+  {
+    "text": "THỰC TẾ CÔNG VIỆC TÔI LÀM CÓ TÍNH CẠNH TRANH RẤT KHỐC LIỆT",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK05/VIVOSSPK05_R160.wav",
+    "speaker": 5
+  },
+  {
+    "text": "ĐAU TĂNG KHI ĐI LẠI NHIỀU VÀ GIẢM KHI NGHỈ NGƠI",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK02/VIVOSSPK02_R102.wav",
+    "speaker": 2
+  },
+  {
+    "text": "THOÁI HÓA KHỚP GỐI TỨC TÌNH TRẠNG SỤN MẶT KHỚP BỊ HƯ",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/train/waves/VIVOSSPK07/VIVOSSPK07_R180.wav",
+    "speaker": 7
+  },
+  {
+    "text": "TRỞ NÊN THỤ ĐỘNG",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV02/VIVOSDEV02_R106.wav",
+    "speaker": 102
+  },
+  {
+    "text": "CŨNG KHIẾN CHO HỌ DÈ DẶT",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV02/VIVOSDEV02_R122.wav",
+    "speaker": 102
+  },
+  {
+    "text": "CHỊ GẶN HỎI ANH THỀ SỐNG THỀ CHẾT LÀ KHÔNG CÓ",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV02/VIVOSDEV02_R130.wav",
+    "speaker": 102
+  },
+  {
+    "text": "ĐIỆN THOẠI RENG NHƯNG TA CŨNG PHẢI NHẤC MÁY ĐÚNG KHÔNG",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV02/VIVOSDEV02_R132.wav",
+    "speaker": 102
+  },
+  {
+    "text": "CŨNG THUỘC LOẠI DÀY ĐẶC NHẤT TRONG HỆ MẶT TRỜI",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV02/VIVOSDEV02_R135.wav",
+    "speaker": 102
+  },
+  {
+    "text": "CÁC VỤ THAM NHŨNG VÀ BÊ BỐI KINH TẾ",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV02/VIVOSDEV02_R137.wav",
+    "speaker": 102
+  },
+  {
+    "text": "CHÚNG CỨ CỐ LÙI LẠI MẶC DÙ VƯỚNG VÍU GÔNG XIỀNG",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV02/VIVOSDEV02_R149.wav",
+    "speaker": 102
+  },
+  {
+    "text": "BỌN BUÔN DỰ ÁN CHẠY CHỌT BÀY RA CÁC DỰ ÁN ĐỂ KIẾM CHÁC",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV02/VIVOSDEV02_R154.wav",
+    "speaker": 102
+  },
+  {
+    "text": "TẤT CẢ MỌI THỨ ĐỀU KỲ LẠ MỘT CÁCH PHI THƯỜNG",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV02/VIVOSDEV02_R015.wav",
+    "speaker": 102
+  },
+  {
+    "text": "CÁC CHƯƠNG TRÌNH CA NHẠC PHẦN LỚN ĐỀU KHÔNG ĐỘT PHÁ",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV02/VIVOSDEV02_R164.wav",
+    "speaker": 102
+  },
+  {
+    "text": "RỒI CHẠY SANG GÕ CỬA PHÒNG BA LE HAI DẤM DÚI",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV02/VIVOSDEV02_R170.wav",
+    "speaker": 102
+  },
+  {
+    "text": "ĐỂ TRẢ TRỞ LẠI ĐẠI DƯƠNG",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV02/VIVOSDEV02_R173.wav",
+    "speaker": 102
+  },
+  {
+    "text": "NÀNG CÓ ĐÔI MẮT TO SÂU VÀ VẦNG TRÁN RỘNG MÊNH MÔNG",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV02/VIVOSDEV02_R181.wav",
+    "speaker": 102
+  },
+  {
+    "text": "TÔI TỰ HỎI PHẢI CHĂNG ĐÓ LÀ DO DAN CÒN QUÁ TRẺ",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV02/VIVOSDEV02_R192.wav",
+    "speaker": 102
+  },
+  {
+    "text": "ỦY BAN CHÂU ÂU KÊU GỌI NHỮNG QUỐC GIA PHÁT TRIỂN CÒN LẠI",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV02/VIVOSDEV02_R195.wav",
+    "speaker": 102
+  },
+  {
+    "text": "VÀ KHI CHÚNG TA SAO NHÃNG CÔNG VIỆC CỦA MÌNH",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV02/VIVOSDEV02_R200.wav",
+    "speaker": 102
+  },
+  {
+    "text": "CÓ THỂ LÀNH LẶN MÀ KHÔNG ĐỂ LẠI VẾT SẸO",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV02/VIVOSDEV02_R027.wav",
+    "speaker": 102
+  },
+  {
+    "text": "MUỐN ĐẸP PHẢI GHÈ LÀM SAO CHO CÁC BÓ CƠ CHÂN NỔI BẬT LÊN",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV02/VIVOSDEV02_R031.wav",
+    "speaker": 102
+  },
+  {
+    "text": "Y TẾ BÌNH HƯNG HÒA BỊ HƯ HỎNG",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV02/VIVOSDEV02_R032.wav",
+    "speaker": 102
+  },
+  {
+    "text": "CÔ CỨ NHÈ NGAY CÁI NỌNG CÁ TRÊ",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV02/VIVOSDEV02_R045.wav",
+    "speaker": 102
+  },
+  {
+    "text": "NẾU TƯỞNG TƯỢNG BẢY TÁM NĂM NỮA",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV02/VIVOSDEV02_R005.wav",
+    "speaker": 102
+  },
+  {
+    "text": "ÔNG CHỦ TỊCH TUYÊN BỐ NHƯ THẾ NÀO",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV02/VIVOSDEV02_R067.wav",
+    "speaker": 102
+  },
+  {
+    "text": "KHIẾN HAI CHA CON CẬU",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV02/VIVOSDEV02_R068.wav",
+    "speaker": 102
+  },
+  {
+    "text": "LÀM ĐẸP KHÔNG ĐÚNG CÁCH",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV02/VIVOSDEV02_R069.wav",
+    "speaker": 102
+  },
+  {
+    "text": "MỖI KHI XE RÁC ĐI NGANG QUA ĐÁNH KẺNG MỚI ĐEM RA ĐỔ",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV02/VIVOSDEV02_R071.wav",
+    "speaker": 102
+  },
+  {
+    "text": "THAY VÌ BỐN GIỜ NHƯ TRƯỚC ĐÂY",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV02/VIVOSDEV02_R076.wav",
+    "speaker": 102
+  },
+  {
+    "text": "HẦU HẾT NANG NÀY CÓ NGUỒN GỐC TỪ GÂN CƠ CHÂN NGỖNG",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV02/VIVOSDEV02_R079.wav",
+    "speaker": 102
+  },
+  {
+    "text": "TIẾNG MÃ TẤU SẮC LẠNH CHẠM NHAU VÀ CẢ TIẾNG RÊN RỈ",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV02/VIVOSDEV02_R087.wav",
+    "speaker": 102
+  },
+  {
+    "text": "CÓ HẲN MỘT LOẠT BÀI VIẾT CHUYÊN ĐỀ VỀ QUẢN TRỊ THƯƠNG HIỆU",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV02/VIVOSDEV02_R089.wav",
+    "speaker": 102
+  },
+  {
+    "text": "HỢP VỚI HƯƠNG VỊ ĐẦU XUÂN",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV02/VIVOSDEV02_R091.wav",
+    "speaker": 102
+  },
+  {
+    "text": "ỔNG NÓI Ở SÀI GÒN ỔNG ĐÃ LÀM ÔNG HỘI ĐỒNG NHƯ THẾ NÀO",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV02/VIVOSDEV02_R099.wav",
+    "speaker": 102
+  },
+  {
+    "text": "BÀ QUẢNG VẪN ĐANG BẬN RỘN",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV02/VIVOSDEV02_R009.wav",
+    "speaker": 102
+  },
+  {
+    "text": "PHÙ HỢP CHO MỌI CÂN NẶNG",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV03/VIVOSDEV03_R109.wav",
+    "speaker": 103
+  },
+  {
+    "text": "ÂM THẦM CHẮT CHIU NUÔI TÔI KHÔN LỚN",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV03/VIVOSDEV03_R010.wav",
+    "speaker": 103
+  },
+  {
+    "text": "VÌ BẠN CÓ THỂ LẢY CÒ TỪNG PHÁT MỘT",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV03/VIVOSDEV03_R113.wav",
+    "speaker": 103
+  },
+  {
+    "text": "VAI TRÒ CỦA CHẾ ĐỘ DINH DƯỠNG",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV03/VIVOSDEV03_R117.wav",
+    "speaker": 103
+  },
+  {
+    "text": "KHÔNG HIỂU SAO",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV03/VIVOSDEV03_R119.wav",
+    "speaker": 103
+  },
+  {
+    "text": "KHIẾN PHỤ HUYNH HIỂU NHẦM",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV03/VIVOSDEV03_R120.wav",
+    "speaker": 103
+  },
+  {
+    "text": "MỖI KHI CƠN GIÓ ĐẾN",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV03/VIVOSDEV03_R125.wav",
+    "speaker": 103
+  },
+  {
+    "text": "NÀY BÓN CHO CON THƯƠNG ĐỠ YẾU ĐAU CÒI CỌC",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV03/VIVOSDEV03_R136.wav",
+    "speaker": 103
+  },
+  {
+    "text": "TRONG TƯ THẾ PHI NGỰA CHỒM LÊN",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV03/VIVOSDEV03_R142.wav",
+    "speaker": 103
+  },
+  {
+    "text": "MÀ CŨNG ĐẦY THANH KHIẾT",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV03/VIVOSDEV03_R144.wav",
+    "speaker": 103
+  },
+  {
+    "text": "MỘT VỤ CHẬP ĐIỆN ĐÃ KHIẾN NGỌN LỬA BÙNG LÊN",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV03/VIVOSDEV03_R148.wav",
+    "speaker": 103
+  },
+  {
+    "text": "BÀ CON CHÒM XÓM",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV03/VIVOSDEV03_R149.wav",
+    "speaker": 103
+  },
+  {
+    "text": "ĐÂY LÀ MỨC LÃI SUẤT THẤP NHẤT QUA CÁC PHIÊN ĐẤU THẦU",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV03/VIVOSDEV03_R156.wav",
+    "speaker": 103
+  },
+  {
+    "text": "DỌC HAI BÊN SÔNG NGÀN SÂU",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV03/VIVOSDEV03_R160.wav",
+    "speaker": 103
+  },
+  {
+    "text": "NHƯNG OÁI ĂM THAY",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV03/VIVOSDEV03_R163.wav",
+    "speaker": 103
+  },
+  {
+    "text": "SAU CẢI CÁCH",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV03/VIVOSDEV03_R180.wav",
+    "speaker": 103
+  },
+  {
+    "text": "MỘT KẾ HOẠCH TƯƠNG TỰ ĐƯỢC ÁP DỤNG Ở ANH",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV03/VIVOSDEV03_R182.wav",
+    "speaker": 103
+  },
+  {
+    "text": "CỠI NGỰA ĐI THI",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV03/VIVOSDEV03_R191.wav",
+    "speaker": 103
+  },
+  {
+    "text": "ÔI DÀO",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV03/VIVOSDEV03_R193.wav",
+    "speaker": 103
+  },
+  {
+    "text": "KHÔNG MỘT CHIẾC XE LẠ NÀO CÓ THỂ MON MEN VÀO ĐƯỢC",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV03/VIVOSDEV03_R195.wav",
+    "speaker": 103
+  },
+  {
+    "text": "RỒI ĐI KHẮP NƠI TÌM THẦY CHỮA BỆNH CHO ANH",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV03/VIVOSDEV03_R198.wav",
+    "speaker": 103
+  },
+  {
+    "text": "BÊN TRONG TRÁI VẢ KHI BỔ RA SẼ RỖNG CHỨ KHÔNG ĐẶC NHƯ TRÁI SUNG",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV03/VIVOSDEV03_R020.wav",
+    "speaker": 103
+  },
+  {
+    "text": "NÊN HAI MỐ CẦU BỊ SỤP ĐẤT KHIẾN LỐI ĐI BỘ QUÁ NGUY HIỂM",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV03/VIVOSDEV03_R029.wav",
+    "speaker": 103
+  },
+  {
+    "text": "LUÔN ỔN ĐỊNH VÀ CÁC XE TRẤU KHÁ NẶNG",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV03/VIVOSDEV03_R041.wav",
+    "speaker": 103
+  },
+  {
+    "text": "VÀ KHI HỌ VẠCH TÓC RA",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV03/VIVOSDEV03_R044.wav",
+    "speaker": 103
+  },
+  {
+    "text": "CỦA CHÍNH SÁCH ĐỐI VỚI QUY MÔ CỦA THỊ TRƯỜNG",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV03/VIVOSDEV03_R046.wav",
+    "speaker": 103
+  },
+  {
+    "text": "SƯƠNG MÙ ĐÃ ĐỌNG THÀNH NHỮNG HẠT GIÁ BĂNG",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV03/VIVOSDEV03_R056.wav",
+    "speaker": 103
+  },
+  {
+    "text": "CHỨ KHÔNG PHẢI TÀI NĂNG THIÊN BẨM NÀO",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV03/VIVOSDEV03_R057.wav",
+    "speaker": 103
+  },
+  {
+    "text": "LÀ TIẾNG TRỐNG LÂN TÙNG XÈNG VUI TAI",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV03/VIVOSDEV03_R061.wav",
+    "speaker": 103
+  },
+  {
+    "text": "MỘT CHUYẾN DU LỊCH DÃ NGOẠI TẠI BÒ CẠP VÀNG",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV03/VIVOSDEV03_R007.wav",
+    "speaker": 103
+  },
+  {
+    "text": "GHÉP CÀNH MAI GIẢO VÀO THÂN CỔ THỤ CHO HOA CÁNH LỚN",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV03/VIVOSDEV03_R082.wav",
+    "speaker": 103
+  },
+  {
+    "text": "ĐỂ CHỌN MÁY IN CHO PHÙ HỢP",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV03/VIVOSDEV03_R092.wav",
+    "speaker": 103
+  },
+  {
+    "text": "KHI TRẪM KHỎI BỆNH THÌ SẼ CHÉM ĐẦU",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV01/VIVOSDEV01_R108.wav",
+    "speaker": 101
+  },
+  {
+    "text": "VIỆC MỘT QUYỂN TIỂU THUYẾT NHƯ THẾ",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV01/VIVOSDEV01_R117.wav",
+    "speaker": 101
+  },
+  {
+    "text": "NHỮNG CƠN GIÓ MẠNH VÀ MƯA ĐÓNG BĂNG GÂY TRƠN TRỢT",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV01/VIVOSDEV01_R012.wav",
+    "speaker": 101
+  },
+  {
+    "text": "NÃO BỘ CHÚNG TA PHÁT TRIỂN NHỮNG RUNG ĐỘNG YÊU THƯƠNG",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV01/VIVOSDEV01_R130.wav",
+    "speaker": 101
+  },
+  {
+    "text": "TRỪ KHI BẠN BIẾT TÔN TRỌNG BẢN THÂN MÌNH",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV01/VIVOSDEV01_R139.wav",
+    "speaker": 101
+  },
+  {
+    "text": "NHỮNG CON ĐƯỜNG NGẮN NGỦN NHƯ NHỮNG NHÁT CẮT",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV01/VIVOSDEV01_R141.wav",
+    "speaker": 101
+  },
+  {
+    "text": "HIỆN RA TẬN PHÍA XA",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV01/VIVOSDEV01_R146.wav",
+    "speaker": 101
+  },
+  {
+    "text": "XIN ĐƯỢC CHÂN KHUÂN VÁC",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV01/VIVOSDEV01_R150.wav",
+    "speaker": 101
+  },
+  {
+    "text": "NHƯNG KHI TIẾN GẦN VÀO VỊNH THÌ MẶT BIỂN BỊ RẠN VỠ",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV01/VIVOSDEV01_R151.wav",
+    "speaker": 101
+  },
+  {
+    "text": "MỘT BÀ NGOẠI GIẶT ĐỒ THUÊ",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV01/VIVOSDEV01_R164.wav",
+    "speaker": 101
+  },
+  {
+    "text": "ĐÔI BÀN TAY EM KHÔNG ĐƯỢC MỀM MẠI VÀ NÕN NÀ",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV01/VIVOSDEV01_R170.wav",
+    "speaker": 101
+  },
+  {
+    "text": "TÂY GIANG VẪN CÒN KHẮC KHOẢI KHÔNG THỂ VÀO XÃ A NÔNG",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV01/VIVOSDEV01_R172.wav",
+    "speaker": 101
+  },
+  {
+    "text": "NHỮNG DỰ ĐỊNH CẦN PHẢI ĐƯỢC BIẾN THÀNH HIỆN THỰC",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV01/VIVOSDEV01_R174.wav",
+    "speaker": 101
+  },
+  {
+    "text": "ĐỂ TÀU KHÔNG PHẢI CƯỠI CẦU TÀU",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV01/VIVOSDEV01_R176.wav",
+    "speaker": 101
+  },
+  {
+    "text": "BÀN CHỔI SƠN BẰNG BÔNG MỀM RẤT PHỔ BIẾN",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV01/VIVOSDEV01_R180.wav",
+    "speaker": 101
+  },
+  {
+    "text": "THẬT SỰ MÀ LÀ BỞI LÒNG HẬN THÙ",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV01/VIVOSDEV01_R187.wav",
+    "speaker": 101
+  },
+  {
+    "text": "VIỆC QUY TỘI ĐỂ BÙNG NỔ LOẠI SÁCH NÀY LÀ DO",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV01/VIVOSDEV01_R188.wav",
+    "speaker": 101
+  },
+  {
+    "text": "DI TÍCH CÓ BẢY PHỖNG ÔNG VÀ HAI PHỖNG BÀ ĐƯỢC LÀM BẰNG GỖ MÍT",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV01/VIVOSDEV01_R027.wav",
+    "speaker": 101
+  },
+  {
+    "text": "CÁC CHÚ CŨNG THOẢI MÁI PHÓNG UẾ GIỮA CHỐN ĐÔNG NGƯỜI MÀ KHÔNG SỢ",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV01/VIVOSDEV01_R028.wav",
+    "speaker": 101
+  },
+  {
+    "text": "TIẾNG CỌC CẠCH KHỰNG LẠI CỦA NHỮNG KHỚP SẮT",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV01/VIVOSDEV01_R002.wav",
+    "speaker": 101
+  },
+  {
+    "text": "NGƯỜI TA NÓI",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV01/VIVOSDEV01_R034.wav",
+    "speaker": 101
+  },
+  {
+    "text": "CŨNG LÊN TIẾNG ỦNG HỘ CÁC KIẾN NGHỊ NÀY",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV01/VIVOSDEV01_R003.wav",
+    "speaker": 101
+  },
+  {
+    "text": "ANH PHÚ CHƯA BÚ ĐƯỢC SỮA MẸ LẦN NÀO",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV01/VIVOSDEV01_R043.wav",
+    "speaker": 101
+  },
+  {
+    "text": "NGỌN LỬA BẠO ĐỘNG Ở TRUNG ĐÔNG VÀ PHÁ VỠ LỘ TRÌNH HÒA BÌNH",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV01/VIVOSDEV01_R044.wav",
+    "speaker": 101
+  },
+  {
+    "text": "VÀ RẤT SÁNG TẠO",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV01/VIVOSDEV01_R055.wav",
+    "speaker": 101
+  },
+  {
+    "text": "NHƯNG GIẤC NGỦ CHẬP CHỜN",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV01/VIVOSDEV01_R057.wav",
+    "speaker": 101
+  },
+  {
+    "text": "GIÁM ĐỐC SỞ GIÁO DỤC ĐÀO TẠO NINH THUẬN CHO BIẾT",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV01/VIVOSDEV01_R058.wav",
+    "speaker": 101
+  },
+  {
+    "text": "ĐÈN BỊ HƯ RỒI BA",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV01/VIVOSDEV01_R069.wav",
+    "speaker": 101
+  },
+  {
+    "text": "TRƯỞNG CÔNG AN XÃ CHẠY SANG CAN NGĂN CŨNG BỊ TUYẾN ĐÁNH TIẾP",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV01/VIVOSDEV01_R071.wav",
+    "speaker": 101
+  },
+  {
+    "text": "NGHE CHÚNG TÔI HỎI ĐIỀU NÀY CHỊ NGÁT RÂN RẤN NƯỚC MẮT",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV01/VIVOSDEV01_R078.wav",
+    "speaker": 101
+  },
+  {
+    "text": "CÔNG VĂN ĐỀ NGHỊ TỈNH CON TUM XÂY DỰNG CỬA KHẨU",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV01/VIVOSDEV01_R086.wav",
+    "speaker": 101
+  },
+  {
+    "text": "NHƯNG TÌNH YÊU VẪN NỒNG NÀN VÀ SAY ĐẮM NHƯ BUỔI BAN ĐẦU",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV01/VIVOSDEV01_R089.wav",
+    "speaker": 101
+  },
+  {
+    "text": "DO CHÍNH PHỦ MỸ TIẾN HÀNH Ở VIỆT NAM",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV01/VIVOSDEV01_R092.wav",
+    "speaker": 101
+  },
+  {
+    "text": "TỈNH QUẢNG TRỊ ĐÃ PHÊ DUYỆT",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV01/VIVOSDEV01_R098.wav",
+    "speaker": 101
+  },
+  {
+    "text": "NHƯNG TÔI THÍCH XEM BỘ PHIM TRUYỆN PHÁT NGAY SAU CHƯƠNG TRÌNH NÀY",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV01/VIVOSDEV01_R099.wav",
+    "speaker": 101
+  },
+  {
+    "text": "BÀ NÓI",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV04/VIVOSDEV04_R100.wav",
+    "speaker": 104
+  },
+  {
+    "text": "CON NHỎ MỞ CÁI TÚI GÚT ĐEO TRÊN CỔ",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV04/VIVOSDEV04_R010.wav",
+    "speaker": 104
+  },
+  {
+    "text": "CŨNG CHẲNG CÒN XÚNG XÍNH QUẦN ÁO MỚI",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV04/VIVOSDEV04_R114.wav",
+    "speaker": 104
+  },
+  {
+    "text": "TRẺ EM ĐÂU CÓ CHƯỚNG NGẠI VẬT",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV04/VIVOSDEV04_R118.wav",
+    "speaker": 104
+  },
+  {
+    "text": "TÔI KHÔNG NỠ LÀM CÔ BÉ THẤT VỌNG",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV04/VIVOSDEV04_R126.wav",
+    "speaker": 104
+  },
+  {
+    "text": "RẤT NHIỀU GỬI GẮM VÀ KỲ VỌNG VÀO ÔNG",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV04/VIVOSDEV04_R127.wav",
+    "speaker": 104
+  },
+  {
+    "text": "ĐANG THẢO LUẬN VỀ ĐỀ XUẤT",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV04/VIVOSDEV04_R129.wav",
+    "speaker": 104
+  },
+  {
+    "text": "CHỦ TỊCH NƯỚC ĐÃ ĐẾN KIỂM TRA TIẾN ĐỘ THI CÔNG",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV04/VIVOSDEV04_R132.wav",
+    "speaker": 104
+  },
+  {
+    "text": "NGHĨA LÀ KÉM CỎI NAM TÍNH HAY SAO",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV04/VIVOSDEV04_R013.wav",
+    "speaker": 104
+  },
+  {
+    "text": "MỘT CÔ GÁI VÁY NGẮN CŨN CỠN CHẠY LÊN HỎI",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV04/VIVOSDEV04_R149.wav",
+    "speaker": 104
+  },
+  {
+    "text": "SẼ KHÔNG KHIẾN BẠN TRÔNG GẦY NHƯ NHỮNG TRANG PHỤC MỘT MÀU",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV04/VIVOSDEV04_R152.wav",
+    "speaker": 104
+  },
+  {
+    "text": "CÔ CHỈ MỚI VÀO LƯỚI NHẶT BÓNG HAI LẦN",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV04/VIVOSDEV04_R162.wav",
+    "speaker": 104
+  },
+  {
+    "text": "HOẶC CHỈ BIỂU HIỆN BẰNG CÁC RỐI LOẠN CO BÓP",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV04/VIVOSDEV04_R182.wav",
+    "speaker": 104
+  },
+  {
+    "text": "NHẰM TẠO RA SỰ HẤP DẪN",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV04/VIVOSDEV04_R186.wav",
+    "speaker": 104
+  },
+  {
+    "text": "THỨ ÂM THANH KHÔNG CHỈ CẢM NHẬN BẰNG THÍNH GIÁC",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV04/VIVOSDEV04_R187.wav",
+    "speaker": 104
+  },
+  {
+    "text": "TỪ NỖI CÔ ĐƠN CỦA MỘT CÔ BÉ BỊ CHA MẸ BỎ QUÊN",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV04/VIVOSDEV04_R189.wav",
+    "speaker": 104
+  },
+  {
+    "text": "CHÍNH BÀ CŨNG LÀ NGƯỜI NUNG NẤU NIỀM ĐAM MÊ DIỄN XUẤT CỦA CÔ CON GÁI",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV04/VIVOSDEV04_R023.wav",
+    "speaker": 104
+  },
+  {
+    "text": "ĐÓ CŨNG LÀ ĐỘNG LỰC THÚC ĐẨY TÔI",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV04/VIVOSDEV04_R002.wav",
+    "speaker": 104
+  },
+  {
+    "text": "NHÓM SINH VIÊN TẠI TRƯỜNG CÙNG HỌP MẶT ĂN TẾT CHUNG",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV04/VIVOSDEV04_R047.wav",
+    "speaker": 104
+  },
+  {
+    "text": "VÌ TỐI ĐÓ",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV04/VIVOSDEV04_R049.wav",
+    "speaker": 104
+  },
+  {
+    "text": "ĐÔI KHI BẠN CŨNG CÓ THỂ LÀM NHỮNG ĐIỀU ĐÓ",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV04/VIVOSDEV04_R004.wav",
+    "speaker": 104
+  },
+  {
+    "text": "RẠCH BÀU MỚP",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV04/VIVOSDEV04_R051.wav",
+    "speaker": 104
+  },
+  {
+    "text": "GÍ HÒN THAN VÀO RƠM",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV04/VIVOSDEV04_R056.wav",
+    "speaker": 104
+  },
+  {
+    "text": "CHÁU SỐT NÊN RẸO RỌC SUỐT ĐÊM",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV04/VIVOSDEV04_R063.wav",
+    "speaker": 104
+  },
+  {
+    "text": "VÀ TÔI THẤY HOA VẠN THỌ VÀNG ƯƠM",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV04/VIVOSDEV04_R081.wav",
+    "speaker": 104
+  },
+  {
+    "text": "TAY KIA XÁCH MỘT TAY GIÓNG MANG CHIẾC VỊM LỚN",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV04/VIVOSDEV04_R086.wav",
+    "speaker": 104
+  },
+  {
+    "text": "NGỦ TRÊN NỆM KHÔNG PHÙ HỢP",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV04/VIVOSDEV04_R089.wav",
+    "speaker": 104
+  },
+  {
+    "text": "NHỮNG NGÀY ĐẦU VẮNG BÓNG BA VIỆT CỨ THỪ NGƯỜI NGHĨ NGỢI",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV04/VIVOSDEV04_R008.wav",
+    "speaker": 104
+  },
+  {
+    "text": "BỊ CÁC CÔ GÁI BAO VÂY RÁO RIẾT",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV04/VIVOSDEV04_R092.wav",
+    "speaker": 104
+  },
+  {
+    "text": "TRƠ TRỌI GIỮA ĐỒNG CÁI NHÌN KHẮC KHOẢI",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV04/VIVOSDEV04_R095.wav",
+    "speaker": 104
+  },
+  {
+    "text": "NGOÀI VIỆC PHÁT HIỆN KẺ THÙ",
+    "path": "/home/21010294/csm_finetune/datasets/vivos/test/waves/VIVOSDEV04/VIVOSDEV04_R097.wav",
+    "speaker": 104
+  }
+]

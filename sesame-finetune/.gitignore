@@ -1,0 +1,14 @@
+__pycache__
+.DS_Store
+.venv
+data/
+exp/
+sandbox.ipynb
+speechmatics*.py
+sweep/
+default_old.yaml
+*.wav
+french/
+gen.ipynb
+.env
+speechmatics.sh

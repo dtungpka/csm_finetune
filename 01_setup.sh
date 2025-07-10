@@ -76,16 +76,16 @@ mkdir -p "$MODELS_DIR"
 # Create HuggingFace token file for automatic authentication
 HF_TOKEN_PATH="$HOME/.cache/huggingface/token"
 mkdir -p "$(dirname "$HF_TOKEN_PATH")"
-echo "REMOVED" > "$HF_TOKEN_PATH"
+echo "blank" > "$HF_TOKEN_PATH"
 echo "HuggingFace token configured for automatic authentication"
 
 cat > .env << EOF
-WANDB_API_KEY=REMOVED
+WANDB_API_KEY=blank
 CSM_REPO_PATH=$CSM_REPO_PATH
 NO_TORCH_COMPILE=1
 HF_HOME=$MODELS_DIR
 TRANSFORMERS_CACHE=$MODELS_DIR
-HF_TOKEN=REMOVED
+HF_TOKEN=blank
 AUDIO_NUM_CODEBOOKS=32
 EOF
 
